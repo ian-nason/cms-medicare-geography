@@ -1,0 +1,71 @@
+repo: Nason/cms-medicare-geography-database
+file: cms_medicare_geography.duckdb
+pretty_name: Medicare Geographic Variation by National, State & County, 2014-2024
+license: other
+license_name: us-government-public-domain
+license_link: https://www.usa.gov/government-works
+tags: [medicare, cms, geographic-variation, health-spending, counties, states, healthcare, public-data, duckdb]
+size_category: 10K<n<100K
+alias: db
+intro: |
+  The complete CMS **Medicare Geographic Variation by National, State & County**
+  Public Use File, 2014-2024 edition, as one typed DuckDB database:
+
+  * **geo_variation** - 36,994 rows, one per YEAR x geography x age level, with
+    all 241 published measures: beneficiary counts (total, Part A+B, Original
+    Medicare, Medicare Advantage), MA participation, demographics, dual
+    eligibility, **observed AND standardized** payment totals, per-capita and
+    per-user payments, utilization (inpatient, outpatient, ASC, SNF, IRF, LTCH,
+    home health, hospice, physician E&M, procedures, tests, imaging, DME,
+    dialysis, FQHC/RHC, ambulance, Part B drugs), readmissions, ER visits and
+    PQI admission rates.
+  * **marker_cells** - every published non-numeric cell verbatim (1,493,791
+    cells): `*` = suppressed (count under 11), `NA` = not available/applicable.
+    A measure is NULL in geo_variation exactly when it appears here.
+  * **codebook** - all 246 columns with the official term names and definitions
+    from the CMS data dictionary PDF, stored types and per-column marker counts.
+  * **sources** - pinned identity (URL, SHA-256, bytes) of the published CSV
+    and captured documentation.
+
+  Geography is **beneficiary residence**, not practice location. National,
+  State and County rows and the three age levels (All / <65 / >=65) overlap by
+  construction - never sum across levels. County rows exist only at the
+  All-ages level. Rates and percentages are **fractions of 1** (2024 national
+  MA participation = 0.5484). FIPS codes are TEXT, keep leading zeros, and are
+  vintage-specific (Connecticut switches from counties to planning regions
+  within the panel).
+quick_start_sql: |
+  -- Standardized vs observed per-capita Medicare payment by state, 2024
+  SELECT BENE_GEO_DESC AS state, BENES_TOTAL_CNT,
+         TOT_MDCR_PYMT_PC AS observed_pc, TOT_MDCR_STDZD_PYMT_PC AS standardized_pc
+  FROM db.geo_variation
+  WHERE YEAR = 2024 AND BENE_GEO_LVL = 'State' AND BENE_AGE_LVL = 'All'
+  ORDER BY standardized_pc DESC LIMIT 15;
+footer: |
+  Reconciliation: row count equals the data.cms.gov portal row count (36,994);
+  portal API control rows (national 2024, Autauga County AL 2024, Connecticut
+  2024) match the CSV field-by-field; MA_PRTCPTN_RATE, every *_PYMT_PCT payment
+  share and BENES_IP_PCT recompute exactly at the published 4-decimal
+  precision. Per-capita / per-user / per-1,000 figures use fractional
+  person-year denominators or unrounded numerators and are published values,
+  not recomputable from other columns - they are preserved, not recomputed.
+
+  Definitions that matter: "standardized" payments remove geographic
+  differences in Medicare payment rates (and are generally lower than observed
+  payments); standardization does NOT adjust for health status. The age levels
+  are a row dimension (age grouping), not age standardization. Payment and
+  utilization measures cover the **Original Medicare (fee-for-service)**
+  population; BENES_MA_CNT / MA_PRTCPTN_RATE describe Medicare Advantage
+  enrollment, and MA_PRTCPTN_RATE = BENES_MA_CNT / BENES_WTH_PTAPTB_CNT.
+  Beneficiary counts are the PUF's full-year-enrollment definitions and differ
+  by design from point-in-time monthly enrollment counts.
+
+  Distinct dates, kept separate: data years 2014-2024; edition published
+  2026-04 (catalog modified 2026-05-15); file Last-Modified 2026-04-29;
+  retrieved 2026-12-22 UTC; build time in the release manifest.
+
+  License: U.S. government work (public domain). Cite: Centers for Medicare &
+  Medicaid Services, Office of Enterprise Data and Analytics, "Medicare
+  Geographic Variation - by National, State & County" (2014-2024).
+  Build pipeline, QA gates and documentation:
+  https://github.com/ian-nason/cms-medicare-geography

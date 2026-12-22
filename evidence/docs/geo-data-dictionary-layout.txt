@@ -1,0 +1,816 @@
+                                 2014-2024 Original Medicare Geographic Variation by National, State & County Data Dictionary
+
+Term Name                                                                           Variable Name                                                                Definition
+Year                                                                                                    YEAR                                                                                             Year
+Geographic Level                                                                         BENE_GEO_LVL                                                                      National, State or County
+State or County                                                                             BENE_GEO_DESC                                                                  Name of State or County
+State and County FIPS Code                                                   BENE_GEO_CD                                                                       State/County FIPS Code
+                                                                                                                                                        All Beneficiaries, Beneficiaries under 65, or
+Age Level                                                                                          BENE_AGE_LVL                                         Beneficiaries 65 or older
+
+                                                                                                                                                        Total count of Medicare beneficiaries.  Includes
+                                                                                                                                                        beneficiaries who had both Part A and Part B
+                                                                                                                                                        coverage and were enrolled in a Medicare
+                                                                                                                                                        Advantage (MA) program at any point during the
+                                                                                                                                                        year, and beneficiaries with only Part A coverage or
+Total Medicare Beneficiaries                                                  BENES_TOTAL_CNT                                                           only Part B coverage at any point during the year.
+
+                                                                                                                                                        Count of Medicare beneficiaries who had both Part
+                                                                                                                                                        A and Part B coverage for all Medicare entitled
+                                                                                                                                                        months.  New enrollees and beneficiaries that died
+                                                                                                                                                        during the year are included as long as they met the
+Beneficiaries with Part A and Part B                                     BENES_WTH_PTAPTB_CNT                                                           above criteria.
+                                                                                                                                                        Count of Medicare beneficiaries who were
+                                                                                                                                                        enrolled in Part A and Part B, as well as Original
+                                                                                                                                                        Medicare coverage for all Medicare entitled
+                                                                                                                                                        months.  New enrollees and beneficiaries that died
+                                                                                                                                                        during the year are included as long as they met the
+Original Medicare (OM) Beneficiaries*                               BENES_OM_CNT                                                                        above criteria.
+                                                                                                                                                        Count of beneficiaries who were enrolled in a
+                                                                                                                                                        Medicare Advantage (MA) program throughout the
+                                                                                                                                                        year.  New enrollees and beneficiaries that died
+MA Beneficiaries                                                                          BENES_MA_CNT                                                  during the year are included.
+                                                                                                                                                        Percentage of beneficiaries who were enrolled in a
+                                                                                                                                                        Medicare Advantage (MA) program throughout the
+                                                                                                                                                        year.  New enrollees and beneficiaries that died
+MA Participation Rate                                                                 MA_PRTCPTN_RATE                                                   during the year are included.
+Average Age                                                                                    BENE_AVG_AGE                                                                     Average age of Original Medicare beneficiaries.
+                                                                                                                                                        Percentage of Original Medicare beneficiaries who
+Percent Female                                                                            BENE_FEML_PCT                                                 are female.
+                                                                                                                                                        Percentage of Original Medicare beneficiaries who
+Percent Male                                                                                  BENE_MALE_PCT                                             are male.
+                                                                                                                                                        Percentage of Original Medicare beneficiaries who
+Percent Non-Hispanic White                                                  BENE_RACE_WHT_PCT                                                           are Non-Hispanic White.
+                                                                                                                                                        Percentage of Original Medicare beneficiaries who
+Percent African American                                                        BENE_RACE_BLACK_PCT                                                     are African American.
+                                                                                                                                                        Percentage of Original Medicare beneficiaries who
+Percent Hispanic                                                                          BENE_RACE_HSPNC_PCT                                           are Hispanic.
+                                                                                                                                                        Percentage of Original Medicare beneficiaries
+Percent Other/Unknown                                                           BENE_RACE_OTHR_PCT                                                      whose race/ethnicity is other or unknown.
+                                                                                                                                                        Percentage of Original Medicare beneficiaries who
+                                                                                                                                                        are eligible for Medicaid for at least one month in
+Percent Eligible for Medicaid**                                              BENE_DUAL_PCT                                                              the year.
+                                                                                                                                                        Total actual Medicare payment for beneficiaries
+                                                                                                                                                        who had both Part A and Part B as well as Original
+                                                                                                                                                        Medicare coverage for all Medicare entitled
+Total Actual Medicare Payment                                            TOT_MDCR_PYMT_AMT                                                              months.
+                                                                                                                                                        Total Medicare payment for Original Medicare
+                                                                                                                                                        beneficiaries, adjusted for geographic differences
+Total Standardized Medicare Payment                              TOT_MDCR_STDZD_PYMT_AMT                                                                in payment rates.
+                                                                                                                                                        Actual per capita Original Medicare payment for
+Actual Per Capita Medicare Payment                                 TOT_MDCR_PYMT_PC                                                                     beneficiaries.
+
+                                                                                                                                       Actual per capita Original Medicare payment for
+                                                                                                                                       beneficiaries, adjusted for geographic differences
+Standardized Per Capita Medicare Payment                   TOT_MDCR_STDZD_PYMT_PC                                                      in payment rates.
+                                                                                                                                       Actual Original Medicare payment for Hospital
+                                                                                                                                       Inpatient services, which are comprised of
+                                                                                                                                       Inpatient Prospective Payment System (IPPS),
+                                                                                                                                       Critical Access Hospitals (CAH), Inpatient
+                                                                                                                                       Psychiatric Facility (IPF) services, and other
+IP Actual Medicare Payment                                                   IP_MDCR_PYMT_AMT                                          inpatient Part A services.
+                                                                                                                                       Actual Original Medicare payment for Hospital
+IP Actual Medicare Payment as % of Total Actual                                                                                        Inpatient services as a percent of total actual
+Medicare Payment                                                                       IP_MDCR_PYMT_PCT                                Original Medicare payment.
+                                                                                                                                       Actual per capita Original Medicare payment for
+IP Per Capita Actual Medicare Payment                            IP_MDCR_PYMT_PC                                                       Hospital Inpatient services.
+                                                                                                                                       Actual per user Original Medicare payment for
+IP Per User Actual Medicare Payment                                IP_MDCR_PYMT_PER_USER                                               Hospital Inpatient services.
+                                                                                                                                       Original Medicare payment for Hospital Inpatient
+                                                                                                                                       services, adjusted for geographic differences in
+IP Standardized Medicare Payment                                     IP_MDCR_STDZD_PYMT_AMT                                            payment rates.
+                                                                                                                                       Original Medicare payment for Hospital Inpatient
+                                                                                                                                       services as a percentage of total Original Medicare
+IP Standardized Medicare Payment as % of Total                                                                                         payment, adjusted for geographic differences in
+Standardized Medicare Payment                                          IP_MDCR_STDZD_PYMT_PCT                                          payment rates.
+                                                                                                                                       Per capita Original Medicare payment for Hospital
+                                                                                                                                       Inpatient services, adjusted for geographic
+IP Per Capita Standardized Medicare Payment              IP_MDCR_STDZD_PYMT_PC                                                         differences in payment rates.
+                                                                                                                                       Per user Original Medicare payment for Hospital
+                                                                                                                                       Inpatient services, adjusted for geographic
+IP Per User Standardized Medicare Payment                  IP_MDCR_STDZD_PYMT_PER_USER                                                 differences in payment rates.
+                                                                                                                                       Number of Original Medicare beneficiaries using
+                                                                                                                                       Hospital Inpatient services with at least one
+IP Users (with a covered stay)                                                BENES_IP_CVRD_STAY_CNT                                   covered stay.
+                                                                                                                                       Percentage of Original Medicare beneficiaries
+                                                                                                                                       using Hospital Inpatient services with at least one
+% of Beneficiaries Using IP                                                      BENES_IP_PCT                                          covered stay.
+                                                                                                                                       Number of Hospital Inpatient covered stays per
+IP Covered Stays Per 1,000 Beneficiaries                         IP_CVRD_STAYS_PER_1000_BENES                                          1,000 OM beneficiaries.
+                                                                                                                                       Number of Hospital Inpatient covered days per
+IP Covered Days Per 1,000 Beneficiaries                          IP_CVRD_DAYS_PER_1000_BENES                                           1,000 OM beneficiaries.
+                                                                                                                                       Total count of inpatient readmissions within 30
+                                                                                                                                       days of an acute hospital stay during the reference
+                                                                                                                                       period, where the reference period refers to an
+                                                                                                                                       inpatient hospital stay during the calendar year,
+                                                                                                                                       regardless of whether the readmission was
+Number of All-Cause Hospital Readmissions                 ACUTE_HOSP_READMSN_CNT                                                       planned or unplanned.
+                                                                                                                                       Percentage of inpatient readmissions within 30
+                                                                                                                                       days of an acute hospital stay during the reference
+                                                                                                                                       period, regardless of whether the readmission was
+All-Cause Hospital 30-Day Readmission Rate               ACUTE_HOSP_READMSN_PCT                                                        planned or unplanned.
+                                                                                                                                       Total count of inpatient or hospital outpatient
+Emergency Room (ER) Visits                                                  BENES_ER_VISITS_CNT                                        Emergency Room (ER) visits.
+                                                                                                                                       Number of inpatient or hospital outpatient
+Emergency Room (ER) Visits per 1,000                                                                                                   Emergency Room (ER) visits per 1,000 OM
+Beneficiaries                                                                                ER_VISITS_PER_1000_BENES                  beneficiaries.
+                                                                                                                                       Percentage of Original Medicare beneficiaries who
+                                                                                                                                       had at least one Emergency Room (ER) visit during
+% of Beneficiaries with an ER Visit                                       BENES_ER_VISITS_PCT                                          the year.
+
+                                                                                                                                     Actual Original Medicare payment for Hospital
+                                                                                                                                     Outpatient department services, which are
+                                                                                                                                     comprised of hospitals reimbursed under the
+                                                                                                                                     Outpatient Prospective Payment System (OPPS)
+                                                                                                                                     and Critical Access Hospital (CAH) outpatient
+OP Actual Medicare Payment                                                 OP_MDCR_PYMT_AMT                                          department services.
+                                                                                                                                     Actual Original Medicare payment for Hospital
+OP Actual Medicare Payment as % of Total Actual                                                                                      Outpatient department services, as a percentage
+Medicare Payment                                                                       OP_MDCR_PYMT_PCT                              of total actual Original Medicare payment.
+                                                                                                                                     Actual per capita Original Medicare payment for
+OP Per Capita Actual Medicare Payment                          OP_MDCR_PYMT_PC                                                       Hospital Outpatient department services.
+                                                                                                                                     Actual per user Original Medicare payment for
+OP Per User Actual Medicare Payment                              OP_MDCR_PYMT_PER_USER                                               Hospital Outpatient department services.
+                                                                                                                                     Original Medicare payment for Hospital Outpatient
+                                                                                                                                     department services, adjusted for geographic
+OP Standardized Medicare Payment                                   OP_MDCR_STDZD_PYMT_AMT                                            differences in payment rates.
+                                                                                                                                     Original Medicare payment for Hospital Outpatient
+                                                                                                                                     department services as a percentage of total
+OP Standardized Medicare Payment as % of Total                                                                                       Original Medicare payment, adjusted for
+Standardized Medicare Payment                                          OP_MDCR_STDZD_PYMT_PCT                                        geographic differences in payment rates.
+
+                                                                                                                                     Per capita Original Medicare payment for Hospital
+                                                                                                                                     Outpatient department services, adjusted for
+OP Per Capita Standardized Medicare Payment            OP_MDCR_STDZD_PYMT_PC                                                         geographic differences in payment rates.
+                                                                                                                                     Per user Original Medicare payment for Hospital
+                                                                                                                                     Outpatient department services, adjusted for
+OP Per User Standardized Medicare Payment                OP_MDCR_STDZD_PYMT_PER_USER                                                 geographic differences in payment rates.
+                                                                                                                                     Number of Original Medicare beneficiaries using
+# OP Users                                                                                      BENES_OP_CNT                         Hospital Outpatient department services.
+                                                                                                                                     Percentage of Original Medicare beneficiaries
+% of Beneficiaries Using OP                                                    BENES_OP_PCT                                          using Hospital Outpatient department services.
+                                                                                                                                     Number of Hospital Outpatient department visits
+OP Visits Per 1,000 Beneficiaries                                         OP_VISITS_PER_1000_BENES                                   per 1,000 OM beneficiaries.
+                                                                                                                                     Actual Original Medicare payment for Ambulatory
+ASC Actual Medicare Payment                                              ASC_MDCR_PYMT_AMT                                           Surgery Center (ASC) services.
+
+                                                                                                                                     Actual Original Medicare payment for Ambulatory
+ASC Actual Medicare Payment as % of Total Actual                                                                                     Surgery Center (ASC) services, as a percentage of
+Medicare Payment                                                                       ASC_MDCR_PYMT_PCT                             total actual Original Medicare payment.
+
+                                                                                                                                     Actual per capita Original Medicare payment for
+ASC Per Capita Actual Medicare Payment                       ASC_MDCR_PYMT_PC                                                        Ambulatory Surgery Center (ASC) services.
+                                                                                                                                     Actual per user Original Medicare payment for
+ASC Per User Actual Medicare Payment                           ASC_MDCR_PYMT_PER_USER                                                Ambulatory Surgery Center (ASC) services.
+                                                                                                                                     Original Medicare payment for Ambulatory Surgery
+                                                                                                                                     Center (ASC) services, adjusted for geographic
+ASC Standardized Medicare Payment                                ASC_MDCR_STDZD_PYMT_AMT                                             differences in payment rates.
+                                                                                                                                     Original Medicare payment for Ambulatory Surgery
+                                                                                                                                     Center (ASC) services as a percentage of total
+ASC Standardized Medicare Payment as % of Total                                                                                      Original Medicare payment, adjusted for
+Standardized Medicare Payment                                          ASC_MDCR_STDZD_PYMT_PCT                                       geographic differences in payment rates.
+                                                                                                                                     Per capita Original Medicare payment for
+                                                                                                                                     Ambulatory Surgery Center (ASC) services,
+                                                                                                                                     adjusted for geographic differences in payment
+ASC Per Capita Standardized Medicare Payment         ASC_MDCR_STDZD_PYMT_PC                                                          rates.
+
+                                                                                                                                     Per user Original Medicare payment for Ambulatory
+                                                                                                                                     Surgery Center (ASC) services, adjusted for
+ASC Per User Standardized Medicare Payment             ASC_MDCR_STDZD_PYMT_PER_USER                                                  geographic differences in payment rates.
+
+                                                                                                                                     Number of Original Medicare beneficiaries using
+# ASC Users                                                                                   BENES_ASC_CNT                          Ambulatory Surgery Center (ASC) services.
+
+                                                                                                                                      Percentage of Original Medicare beneficiaries
+% of Beneficiaries Using ASC                                                 BENES_ASC_PCT                                            using Ambulatory Surgery Center (ASC) services.
+                                                                                                                                      Number of Ambulatory Surgery Center (ASC)
+ASC Events Per 1,000 Beneficiaries                                    ASC_EVENTS_PER_1000_BENES                                       events per 1,000 OM beneficiaries.
+                                                                                                                                      Actual Original Medicare payment for Post-acute
+SNF Actual Medicare Payment                                              SNF_MDCR_PYMT_AMT                                            care Skilled Nursing Facility (SNF) services.
+                                                                                                                                      Actual Original Medicare payment for Skilled
+SNF Actual Medicare Payment as % of Total Actual                                                                                      Nursing Facility (SNF) services as a percent of total
+Medicare Payment                                                                      SNF_MDCR_PYMT_PCT                               actual Original Medicare payment.
+                                                                                                                                      Actual per capita Original Medicare payment for
+SNF Per Capita Actual Medicare Payment                       SNF_MDCR_PYMT_PC                                                         Skilled Nursing Facility (SNF) services.
+                                                                                                                                      Actual per user Original Medicare payment for
+SNF Per User Actual Medicare Payment                           SNF_MDCR_PYMT_PER_USER                                                 Skilled Nursing Facility (SNF) services.
+                                                                                                                                      Original Medicare payment for Skilled Nursing
+                                                                                                                                      Facility (SNF) services, adjusted for geographic
+SNF Standardized Medicare Payment                               SNF_MDCR_STDZD_PYMT_AMT                                               differences in payment rates.
+                                                                                                                                      Original Medicare payment for Skilled Nursing
+                                                                                                                                      Facility (SNF) services as a percentage of total
+SNF Standardized Medicare Payment as % of Total                                                                                       Original Medicare payment, adjusted for
+Standardized Medicare Payment                                          SNF_MDCR_STDZD_PYMT_PCT                                        geographic differences in payment rates.
+                                                                                                                                      Per capita Original Medicare payment for Skilled
+                                                                                                                                      Nursing Facility (SNF) services, adjusted for
+SNF Per Capita Standardized Medicare Payment         SNF_MDCR_STDZD_PYMT_PC                                                           geographic differences in payment rates.
+                                                                                                                                      Per user Original Medicare payment for Skilled
+                                                                                                                                      Nursing Facility (SNF) services, adjusted for
+SNF Per User Standardized Medicare Payment             SNF_MDCR_STDZD_PYMT_PER_USER                                                   geographic differences in payment rates.
+                                                                                                                                      Number of Original Medicare beneficiaries using
+                                                                                                                                      Skilled Nursing Facility (SNF) services with at least
+# SNF Users (with a covered stay)                                        BENES_SNF_CNT                                                one covered stay.
+                                                                                                                                      Percentage of Original Medicare beneficiaries
+                                                                                                                                      using Skilled Nursing Facility (SNF) services with at
+% of Beneficiaries Using SNF                                                  BENES_SNF_PCT                                           least one covered stay.
+                                                                                                                                      Number of Skilled Nursing Facility (SNF) covered
+SNF Covered Stays Per 1,000 Beneficiaries                    SNF_CVRD_STAYS_PER_1000_BENES                                            stays per 1,000 OM beneficiaries.
+                                                                                                                                      Number of Skilled Nursing Facility (SNF) covered
+SNF Covered Days Per 1,000 Beneficiaries                     SNF_CVRD_DAYS_PER_1000_BENES                                             days per 1,000 OM beneficiaries.
+                                                                                                                                      Actual Original Medicare payment for Inpatient
+IRF Actual Medicare Payment                                                IRF_MDCR_PYMT_AMT                                          Rehabilitation Facility (IRF) services.
+                                                                                                                                      Actual Original Medicare payment for Inpatient
+IRF Actual Medicare Payment as % of Total Actual                                                                                      Rehabilitation Facility (IRF) services as a percent of
+Medicare Payment                                                                      IRF_MDCR_PYMT_PCT                               total actual Original Medicare payment.
+                                                                                                                                      Actual per capita Original Medicare payment for
+IRF Per Capita Actual Medicare Payment                         IRF_MDCR_PYMT_PC                                                       Inpatient Rehabilitation Facility (IRF) services.
+                                                                                                                                      Actual per user Original Medicare payment for
+IRF Per User Actual Medicare Payment                             IRF_MDCR_PYMT_PER_USER                                               Inpatient Rehabilitation Facility (IRF) services.
+                                                                                                                                      Original Medicare payment for Inpatient
+                                                                                                                                      Rehabilitation Facility (IRF) services, adjusted for
+IRF Standardized Medicare Payment                                  IRF_MDCR_STDZD_PYMT_AMT                                            geographic differences in payment rates.
+                                                                                                                                      Original Medicare payment for Inpatient
+                                                                                                                                      Rehabilitation Facility (IRF) services as a
+                                                                                                                                      percentage of total Original Medicare payment,
+IRF Standardized Medicare Payment as % of Total                                                                                       adjusted for geographic differences in payment
+Standardized Medicare Payment                                          IRF_MDCR_STDZD_PYMT_PCT                                        rates.
+
+                                                                                                                                      Per capita Original Medicare payment for Inpatient
+                                                                                                                                      Rehabilitation Facility (IRF) services, adjusted for
+IRF Per Capita Standardized Medicare Payment           IRF_MDCR_STDZD_PYMT_PC                                                         geographic differences in payment rates.
+
+                                                                                                                                      Per user Original Medicare payment for Inpatient
+                                                                                                                                      Rehabilitation Facility (IRF) services, adjusted for
+IRF Per User Standardized Medicare Payment               IRF_MDCR_STDZD_PYMT_PER_USER                                                 geographic differences in payment rates.
+
+                                                                                                                                   Number of Original Medicare beneficiaries using
+                                                                                                                                   Inpatient Rehabilitation Facility (IRF) services with
+# IRF Users (with a covered stay)                                          BENES_IRF_CNT                                           at least one covered stay.
+                                                                                                                                   Percentage of Original Medicare beneficiaries
+                                                                                                                                   using Inpatient Rehabilitation Facility (IRF) services
+% of Beneficiaries Using IRF                                                    BENES_IRF_PCT                                      with at least one covered stay.
+                                                                                                                                   Number of Inpatient Rehabilitation Facility (IRF)
+IRF Covered Stays Per 1,000 Beneficiaries                      IRF_CVRD_STAYS_PER_1000_BENES                                       covered stays per 1,000 OM beneficiaries.
+                                                                                                                                   Number of Inpatient Rehabilitation Facility (IRF)
+IRF Covered Days Per 1,000 Beneficiaries                       IRF_CVRD_DAYS_PER_1000_BENES                                        covered days per 1,000 OM beneficiaries.
+                                                                                                                                   Actual Original Medicare payment for Long-Term
+LTCH Actual Medicare Payment                                           LTCH_MDCR_PYMT_AMT                                          Care Hospital (LTCH) services.
+                                                                                                                                   Actual Original Medicare payment for Long-Term
+LTCH Actual Medicare Payment as % of Total                                                                                         Care Hospital (LTCH) services as a percent of total
+Actual Medicare Payment                                                        LTCH_MDCR_PYMT_PCT                                  actual Medicare payment.
+                                                                                                                                   Actual per capita Original Medicare payment for
+LTCH Per Capita Actual Medicare Payment                    LTCH_MDCR_PYMT_PC                                                       Long-Term Care Hospital (LTCH) services.
+                                                                                                                                   Actual per user Original Medicare payment for
+LTCH Per User Actual Medicare Payment                        LTCH_MDCR_PYMT_PER_USER                                               Long-Term Care Hospital (LTCH) services.
+                                                                                                                                   Original Medicare payment for Long-Term Care
+                                                                                                                                   Hospital (LTCH) services, adjusted for geographic
+LTCH Standardized Medicare Payment                             LTCH_MDCR_STDZD_PYMT_AMT                                            differences in payment rates.
+                                                                                                                                   Original Medicare payment for Long-Term Care
+                                                                                                                                   Hospital (LTCH) services as a percentage of total
+LTCH Standardized Medicare Payment as % of                                                                                         Original Medicare payment, adjusted for
+Total Standardized Medicare Payment                               LTCH_MDCR_STDZD_PYMT_PCT                                         geographic differences in payment rates.
+                                                                                                                                   Per capita Original Medicare payment for Long-
+                                                                                                                                   Term Care Hospital (LTCH) services, adjusted for
+LTCH Per Capita Standardized Medicare Payment      LTCH_MDCR_STDZD_PYMT_PC                                                         geographic differences in payment rates.
+                                                                                                                                   Per user Original Medicare payment for Long-Term
+                                                                                                                                   Care Hospital (LTCH) services, adjusted for
+LTCH Per User Standardized Medicare Payment          LTCH_MDCR_STDZD_PYMT_PER_USER                                                 geographic differences in payment rates.
+                                                                                                                                   Number of Original Medicare beneficiaries using
+                                                                                                                                   Long-Term Care Hospital (LTCH) services with at
+LTCH Users (with a covered stay)                                        BENES_LTCH_CNT                                             least one covered stay.
+                                                                                                                                   Percentage of Original Medicare beneficiaries
+                                                                                                                                   using Long-Term Care Hospital (LTCH) services
+% of Beneficiaries Using LTCH                                               BENES_LTCH_PCT                                         with at least one covered stay.
+                                                                                                                                   Number of Long-Term Care Hospital (LTCH)
+LTCH Covered Stays Per 1,000 Beneficiaries                 LTCH_CVRD_STAYS_PER_1000_BENES                                          covered stays per 1,000 OM beneficiaries.
+                                                                                                                                   Number of Long-Term Care Hospital (LTCH)
+LTCH Covered Days Per 1,000 Beneficiaries                  LTCH_CVRD_DAYS_PER_1000_BENES                                           covered days per 1,000 OM beneficiaries.
+                                                                                                                                   Actual Original Medicare payment for Home Health
+HH Actual Medicare Payment                                                HH_MDCR_PYMT_AMT                                         services.
+                                                                                                                                   Actual Original Medicare payment for Home Health
+HH Actual Medicare Payment as % of Total Actual                                                                                    services, as a percentage of total actual Original
+Medicare Payment                                                                       HH_MDCR_PYMT_PCT                            Medicare payment.
+                                                                                                                                   Actual per capita Original Medicare payment for
+HH Per Capita Actual Medicare Payment                         HH_MDCR_PYMT_PC                                                      Home Health services.
+                                                                                                                                   Actual per user Original Medicare payment for
+HH Per User Actual Medicare Payment                             HH_MDCR_PYMT_PER_USER                                              Home Health services.
+                                                                                                                                   Original Medicare payment for Home Health
+                                                                                                                                   services, adjusted for geographic differences in
+HH Standardized Medicare Payment                                  HH_MDCR_STDZD_PYMT_AMT                                           payment rates.
+                                                                                                                                   Original Medicare payment for Home Health
+                                                                                                                                   services as a percentage of total Original Medicare
+HH Standardized Medicare Payment as % of Total                                                                                     payment, adjusted for geographic differences in
+Standardized Medicare Payment                                          HH_MDCR_STDZD_PYMT_PCT                                      payment rates.
+
+                                                                                                                                    Per capita Original Medicare payment for Home
+                                                                                                                                    Health services, adjusted for geographic
+HH Per Capita Standardized Medicare Payment           HH_MDCR_STDZD_PYMT_PC                                                         differences in payment rates.
+                                                                                                                                    Per user Original Medicare payment for Home
+                                                                                                                                    Health services, adjusted for geographic
+HH Per User Standardized Medicare Payment                   HH_MDCR_STDZD_PYMT_PER_USER                                             differences in payment rates.
+                                                                                                                                    Number of Original Medicare beneficiaries using
+# HH Users                                                                                      BENES_HH_CNT                        Home Health services.
+                                                                                                                                    Percentage of Original Medicare beneficiaries
+% of Beneficiaries Using HH                                                    BENES_HH_PCT                                         using Home Health services.
+                                                                                                                                    Number of Home Health episodes per 1,000 OM
+HH Episodes Per 1,000 Beneficiaries                                 HH_EPISODES_PER_1000_BENES                                      beneficiaries.
+                                                                                                                                    Number of Home Health visits per 1,000 OM
+HH Visits Per 1,000 Beneficiaries                                         HH_VISITS_PER_1000_BENES                                  beneficiaries.
+                                                                                                                                    Actual Original Medicare payment for Hospice
+Hospice Actual Medicare Payment                                      HOSPC_MDCR_PYMT_AMT                                            services.
+                                                                                                                                    Actual Original Medicare payment for Hospice
+Hospice Actual Medicare Payment as % of Total                                                                                       services as a percent of total actual  Original
+Actual Medicare Payment                                                        HOSPC_MDCR_PYMT_PCT                                  Medicare payment.
+                                                                                                                                    Actual per capita Original Medicare payment for
+Hospice Per Capita Actual Medicare Payment               HOSPC_MDCR_PYMT_PC                                                         Hospice services.
+                                                                                                                                    Actual per user Original Medicare payment for
+Hospice Per User Actual Medicare Payment                   HOSPC_MDCR_PYMT_PER_USER                                                 Hospice services.
+                                                                                                                                    Original Medicare payment for Hospice services,
+                                                                                                                                    adjusted for geographic differences in payment
+Hospice Standardized Medicare Payment                        HOSPC_MDCR_STDZD_PYMT_AMT                                              rates.
+                                                                                                                                    Original Medicare payment for Hospice services as
+                                                                                                                                    a percentage of total Original Medicare payment,
+Hospice Standardized Medicare Payment as % of                                                                                       adjusted for geographic differences in payment
+Total Standardized Medicare Payment                               HOSPC_MDCR_STDZD_PYMT_PCT                                         rates.
+                                                                                                                                    Per capita Original Medicare payment for Hospice
+Hospice Per Capita Standardized Medicare                                                                                            services, adjusted for geographic differences in
+Payment                                                                                         HOSPC_MDCR_STDZD_PYMT_PC            payment rates.
+                                                                                                                                    Per user Original Medicare payment for Hospice
+                                                                                                                                    services, adjusted for geographic differences in
+Hospice Per User Standardized Medicare Payment     HOSPC_MDCR_STDZD_PYMT_PER_USER                                                   payment rates.
+                                                                                                                                    Number of Original Medicare beneficiaries using
+# Hospice Users (with a covered stay)                               BENES_HOSPC_CNT                                                 Hospice services with at least one covered stay.
+                                                                                                                                    Percentage of Original Medicare beneficiaries
+                                                                                                                                    using Hospice services with at least one covered
+% of Beneficiaries Using Hospice                                         BENES_HOSPC_PCT                                            stay.
+                                                                                                                                    Number of Hospice covered stays per 1,000 OM
+Hospice Covered Stays Per 1,000 Beneficiaries           HOSPC_CVRD_STAYS_PER_1000_BENES                                             beneficiaries.
+                                                                                                                                    Number of Hospice covered days per 1,000 OM
+Hospice Covered Days Per 1,000 Beneficiaries            HOSPC_CVRD_DAYS_PER_1000_BENES                                              beneficiaries.
+                                                                                                                                    Actual Original Medicare payment for services in
+                                                                                                                                    the Evaluation and Management (E&M) category,
+E&M Actual Medicare Payment                                             EM_MDCR_PYMT_AMT                                            as defined by RBCS.
+                                                                                                                                    Actual Original Medicare payment for services in
+                                                                                                                                    the Evaluation and Management (E&M) category as
+E&M Actual Medicare Payment as % of Total Actual                                                                                    defined by RBCS, as a percentage of total actual
+Medicare Payment                                                                       EM_MDCR_PYMT_PCT                             Original Medicare payment.
+                                                                                                                                    Actual per capita Original Medicare payment for
+                                                                                                                                    services in the Evaluation and Management (E&M)
+E&M Per Capita Actual Medicare Payment                      EM_MDCR_PYMT_PC                                                         category, as defined by RBCS.
+                                                                                                                                    Actual per user Original Medicare payment for
+                                                                                                                                    services in the Evaluation and Management (E&M)
+E&M Per User Actual Medicare Payment                          EM_MDCR_PYMT_PER_USER                                                 category, as defined by RBCS.
+
+                                                                                                                                    Original Medicare payment for services in the
+                                                                                                                                    Evaluation and Management (E&M) category as
+                                                                                                                                    defined by RBCS, adjusted for geographic
+E&M Standardized Medicare Payment                               EM_MDCR_STDZD_PYMT_AMT                                              differences in payment rates.
+                                                                                                                                    Original Medicare payment for services in the
+                                                                                                                                    Evaluation and Management (E&M) category as
+                                                                                                                                    defined by RBCS, as a percentage of total Original
+E&M Standardized Medicare Payment as % of Total                                                                                     Medicare payment adjusted for geographic
+Standardized Medicare Payment                                          EM_MDCR_STDZD_PYMT_PCT                                       differences in payment rates.
+                                                                                                                                    Per capita Original Medicare payment for services
+                                                                                                                                    in the Evaluation and Management (E&M) category
+                                                                                                                                    as defined by RBCS, adjusted for geographic
+E&M Per Capita Standardized Medicare Payment        EM_MDCR_STDZD_PYMT_PC                                                           differences in payment rates.
+                                                                                                                                    Per user Original Medicare payment for services in
+                                                                                                                                    the Evaluation and Management (E&M) category as
+                                                                                                                                    defined by RBCS, adjusted for geographic
+E&M Per User Standardized Medicare Payment            EM_MDCR_STDZD_PYMT_PER_USER                                                   differences in payment rates.
+                                                                                                                                    Number of Original Medicare beneficiaries using
+                                                                                                                                    services in the Evaluation and Management (E&M)
+# E&M Users                                                                                   BENES_EM_CNT                          category, as defined by RBCS.
+
+                                                                                                                                    Percentage of Original Medicare beneficiaries
+                                                                                                                                    using services in the Evaluation and Management
+% of Beneficiaries Using E&M                                                BENES_EM_PCT                                            (E&M) category, as defined by RBCS.
+                                                                                                                                    Number of events in the Evaluation and
+                                                                                                                                    Management (E&M) category as defined by RBCS,
+E&M Events Per 1,000 Beneficiaries                                   EM_EVNTS_PER_1000_BENES                                        per 1,000 OM beneficiaries.
+                                                                                                                                    Actual Original Medicare payment for services in
+Procedures Actual Medicare Payment                               PRCDRS_MDCR_PYMT_AMT                                               the Procedures category, as defined by RBCS.
+                                                                                                                                    Actual Original Medicare payment for services in
+                                                                                                                                    the Procedures category as defined by RBCS, as a
+Procedures Actual Medicare Payment as % of Total                                                                                    percentage of total actual Original Medicare
+Actual Medicare Payment                                                        PRCDRS_MDCR_PYMT_PCT                                 payment.
+                                                                                                                                    Actual per capita Original Medicare payment for
+                                                                                                                                    services in the Procedures category, as defined by
+Procedures Per Capita Actual Medicare Payment        PRCDRS_MDCR_PYMT_PC                                                            RBCS.
+                                                                                                                                    Actual per user Original Medicare payment for
+                                                                                                                                    services in the Procedures category, as defined by
+Procedures Per User Actual Medicare Payment            PRCDRS_MDCR_PYMT_PER_USER                                                    RBCS.
+
+                                                                                                                                    Original Medicare payment for services in the
+                                                                                                                                    Procedures category as defined by RBCS, adjusted
+Procedures Standardized Medicare Payment                 PRCDRS_MDCR_STDZD_PYMT_AMT                                                 for geographic differences in payment rates.
+
+                                                                                                                                    Original Medicare payment for services in the
+                                                                                                                                    Procedures category as defined by RBCS, as a
+                                                                                                                                    percentage of total Original Medicare payment
+Procedures Standardized Medicare Payment as %                                                                                       adjusted for geographic differences in payment
+of Total Standardized Medicare Payment                         PRCDRS_MDCR_STDZD_PYMT_PCT                                           rates.
+                                                                                                                                    Per capita Original Medicare payment for services
+                                                                                                                                    in the Procedures category as defined by RBCS,
+Procedures Per Capita Standardized Medicare                                                                                         adjusted for geographic differences in payment
+Payment                                                                                         PRCDRS_MDCR_STDZD_PYMT_PC           rates.
+                                                                                                                                    Per user Original Medicare payment for services in
+                                                                                                                                    the Procedures category as defined by RBCS,
+Procedures Per User Standardized Medicare                                                                                           adjusted for geographic differences in payment
+Payment                                                                                         PRCDRS_MDCR_STDZD_PYMT_PER_USER     rates.
+                                                                                                                                    Number of Original Medicare beneficiaries using
+                                                                                                                                    services in the Procedures category, as defined by
+# Procedure Users                                                                       BENES_PRCDRS_CNT                            RBCS.
+
+                                                                                                                                     Percentage of Original Medicare beneficiaries
+                                                                                                                                     using services in the Procedures category, as
+% of Beneficiaries Using Procedures                                  BENES_PRCDRS_PCT                                                defined by RBCS.
+                                                                                                                                     Number of events in the Procedures category as
+Procedure Events Per 1,000 Beneficiaries                       PRCDR_EVNTS_PER_1000_BENES                                            defined by RBCS, per 1,000 OM beneficiaries.
+                                                                                                                                     Actual Original Medicare payment for services in
+Tests Actual Medicare Payment                                            TESTS_MDCR_PYMT_AMT                                         the Tests category, as defined by RBCS.
+                                                                                                                                     Actual Original Medicare payment for services in
+                                                                                                                                     the Tests category as defined by RBCS, as a
+Tests Actual Medicare Payment as % of Total                                                                                          percentage of total actual Original Medicare
+Actual Medicare Payment                                                        TESTS_MDCR_PYMT_PCT                                   payment.
+
+                                                                                                                                     Actual per capita Original Medicare payment for
+Tests Per Capita Actual Medicare Payment                     TESTS_MDCR_PYMT_PC                                                      services in the Tests category, as defined by RBCS.
+
+                                                                                                                                     Actual per user Original Medicare payment for
+Tests Per User Actual Medicare Payment                         TESTS_MDCR_PYMT_PER_USER                                              services in the Tests category, as defined by RBCS.
+                                                                                                                                     Original Medicare payment for services in the Tests
+                                                                                                                                     category as defined by RBCS, adjusted for
+Tests Standardized Medicare Payment                              TESTS_MDCR_STDZD_PYMT_AMT                                           geographic differences in payment rates.
+
+                                                                                                                                     Original Medicare payment for services in the Tests
+                                                                                                                                     category as defined by RBCS, as a percentage of
+Tests Standardized Medicare Payment as % of Total                                                                                    total Original Medicare payment adjusted for
+Standardized Medicare Payment                                          TESTS_MDCR_STDZD_PYMT_PCT                                     geographic differences in payment rates.
+
+                                                                                                                                     Per capita Original Medicare payment for services
+                                                                                                                                     in the Tests category as defined by RBCS, adjusted
+Tests Per Capita Standardized Medicare Payment       TESTS_MDCR_STDZD_PYMT_PC                                                        for geographic differences in payment rates.
+
+                                                                                                                                     Per user Original Medicare payment for services in
+                                                                                                                                     the Tests category as defined by RBCS, adjusted
+Tests Per User Standardized Medicare Payment           TESTS_MDCR_STDZD_PYMT_PER_USER                                                for geographic differences in payment rates.
+
+                                                                                                                                     Number of Original Medicare beneficiaries using
+# Test Users                                                                                    BENES_TESTS_CNT                      services in the Tests category, as defined by RBCS.
+
+                                                                                                                                     Percentage of Original Medicare beneficiaries
+                                                                                                                                     using services in the Tests category, as defined by
+% of Beneficiaries Using Tests                                               BENES_TESTS_PCT                                         RBCS.
+                                                                                                                                     Number of events in the Tests category as defined
+Test Events Per 1,000 Beneficiaries                                    TESTS_EVNTS_PER_1000_BENES                                    by RBCS, per 1,000 OM beneficiaries.
+                                                                                                                                     Actual Original Medicare payment for services in
+Imaging Actual Medicare Payment                                       IMGNG_MDCR_PYMT_AMT                                            the Imaging category, as defined by RBCS.
+                                                                                                                                     Actual Original Medicare payment for services in
+                                                                                                                                     the Imaging category as defined by RBCS, as a
+Imaging Actual Medicare Payment as % of Total                                                                                        percentage of total actual Original Medicare
+Actual Medicare Payment                                                        IMGNG_MDCR_PYMT_PCT                                   payment.
+                                                                                                                                     Actual per capita Original Medicare payment for
+                                                                                                                                     services in the Imaging category, as defined by
+Imaging Per Capita Actual Medicare Payment                IMGNG_MDCR_PYMT_PC                                                         RBCS.
+                                                                                                                                     Actual per user Original Medicare payment for
+                                                                                                                                     services in the Imaging category, as defined by
+Imaging Per User Actual Medicare Payment                    IMGNG_MDCR_PYMT_PER_USER                                                 RBCS.
+                                                                                                                                     Original Medicare payment for services in the
+                                                                                                                                     Imaging category as defined by RBCS, adjusted for
+Imaging Standardized Medicare Payment                         IMGNG_MDCR_STDZD_PYMT_AMT                                              geographic differences in payment rates.
+
+                                                                                                                                   Original Medicare payment for services in the
+                                                                                                                                   Imaging category as defined by RBCS, as a
+                                                                                                                                   percentage of total Original Medicare payment
+Imaging Standardized Medicare Payment as % of                                                                                      adjusted for geographic differences in payment
+Total Standardized Medicare Payment                              IMGNG_MDCR_STDZD_PYMT_PCT                                         rates.
+                                                                                                                                   Per capita Original Medicare payment for services
+                                                                                                                                   in the Imaging category as defined by RBCS,
+                                                                                                                                   adjusted for geographic differences in payment
+Imaging Per Capita Standardized Medicare Payment  IMGNG_MDCR_STDZD_PYMT_PC                                                         rates.
+
+                                                                                                                                   Per user Original Medicare payment for services in
+                                                                                                                                   the Imaging category as defined by RBCS, adjusted
+Imaging Per User Standardized Medicare Payment      IMGNG_MDCR_STDZD_PYMT_PER_USER                                                 for geographic differences in payment rates.
+
+                                                                                                                                   Number of Original Medicare beneficiaries using
+                                                                                                                                   services in the Imaging category, as defined by
+# Imaging Users                                                                            BENES_IMGNG_CNT                         RBCS.
+                                                                                                                                   Percentage of Original Medicare beneficiaries
+                                                                                                                                   using services in the Imaging category, as defined
+% of Beneficiaries Using Imaging                                          BENES_IMGNG_PCT                                          by RBCS.
+                                                                                                                                   Number of events in the Imaging category as
+Imaging Events Per 1,000 Beneficiaries                             IMGNG_EVNTS_PER_1000_BENES                                      defined by RBCS, per 1,000 OM beneficiaries.
+                                                                                                                                   Actual Original Medicare payment for services in
+                                                                                                                                   the Durable Medical Equipment (DME) category,
+DME Actual Medicare Payment                                             DME_MDCR_PYMT_AMT                                          as defined by RBCS.
+                                                                                                                                   Actual Original Medicare payment for services in
+                                                                                                                                   the Durable Medical Equipment (DME) category as
+DME Actual Medicare Payment as % of Total Actual                                                                                   defined by RBCS, as a percentage of total actual
+Medicare Payment                                                                     DME_MDCR_PYMT_PCT                             Original Medicare payment.
+                                                                                                                                   Actual per capita Original Medicare payment for
+                                                                                                                                   services in the Durable Medical Equipment (DME)
+DME Per Capita Actual Medicare Payment                      DME_MDCR_PYMT_PC                                                       category, as defined by RBCS.
+                                                                                                                                   Actual per user Original Medicare payment for
+                                                                                                                                   services in the Durable Medical Equipment (DME)
+DME Per User Actual Medicare Payment                          DME_MDCR_PYMT_PER_USER                                               category, as defined by RBCS.
+                                                                                                                                   Original Medicare payment for services in the
+                                                                                                                                   Durable Medical Equipment (DME) category as
+                                                                                                                                   defined by RBCS, adjusted for geographic
+DME Standardized Medicare Payment                               DME_MDCR_STDZD_PYMT_AMT                                            differences in payment rates.
+                                                                                                                                   Original Medicare payment for services in the
+                                                                                                                                   Durable Medical Equipment (DME) category as
+                                                                                                                                   defined by RBCS, as a percentage of total Original
+DME Standardized Medicare Payment as % of Total                                                                                    Medicare payment adjusted for geographic
+Standardized Medicare Payment                                          DME_MDCR_STDZD_PYMT_PCT                                     differences in payment rates.
+                                                                                                                                   Per capita Original Medicare payment for services
+                                                                                                                                   in the Durable Medical Equipment (DME) category
+                                                                                                                                   as defined by RBCS, adjusted for geographic
+DME Per Capita Standardized Medicare Payment        DME_MDCR_STDZD_PYMT_PC                                                         differences in payment rates.
+                                                                                                                                   Per user Original Medicare payment for services in
+                                                                                                                                   the Durable Medical Equipment (DME) category as
+                                                                                                                                   defined by RBCS, adjusted for geographic
+DME Per User Standardized Medicare Payment            DME_MDCR_STDZD_PYMT_PER_USER                                                 differences in payment rates.
+                                                                                                                                   Number of Original Medicare beneficiaries using
+                                                                                                                                   services in the Durable Medical Equipment (DME)
+# DME Users                                                                                  BENES_DME_CNT                         category, as defined by RBCS.
+                                                                                                                                   Percentage of Original Medicare beneficiaries
+                                                                                                                                   using services in the Durable Medical Equipment
+% of Beneficiaries Using DME                                                BENES_DME_PCT                                          (DME) category, as defined by RBCS.
+                                                                                                                                   Number of events in the Durable Medical
+                                                                                                                                   Equipment (DME) category as defined by RBCS,
+DME Events Per 1,000 Beneficiaries                                   DME_EVNTS_PER_1000_BENES                                      per 1,000 OM beneficiaries.
+
+Outpatient Dialysis Facility Actual Medicare                                                                                            Actual Original Medicare payment for Outpatient
+Payment                                                                                           OP_DLYS_MDCR_PYMT_AMT                 Dialysis Facility services.
+                                                                                                                                        Actual Original Medicare payment for Outpatient
+Outpatient Dialysis Facility Actual Medicare                                                                                            Dialysis Facility services, as a percentage of total
+Payment as % of Total Actual Medicare Payment         OP_DLYS_MDCR_PYMT_PCT                                                             actual Medicare payment.
+Outpatient Dialysis Facility Per Capita Actual                                                                                          Actual per capita Original Medicare payment for
+Medicare Payment                                                                       OP_DLYS_MDCR_PYMT_PC                             Outpatient Dialysis Facility services.
+Outpatient Dialysis Facility Per User Actual                                                                                            Actual per user Original Medicare payment for
+Medicare Payment                                                                       OP_DLYS_MDCR_PYMT_PER_USER                       Outpatient Dialysis Facility services.
+                                                                                                                                        Original Medicare payment for Outpatient Dialysis
+Outpatient Dialysis Facility Standardized Medicare                                                                                      Facility services, adjusted for geographic
+Payment                                                                                          OP_DLYS_MDCR_STDZD_PYMT_AMT            differences in payment rates.
+                                                                                                                                        Original Medicare payment for Outpatient Dialysis
+Outpatient Dialysis Facility Standardized Medicare                                                                                      Facility services as a percentage of total Original
+Payment as % of Total Standardized Medicare                                                                                             Medicare payment, adjusted for geographic
+Payment                                                                                         OP_DLYS_MDCR_STDZD_PYMT_PCT             differences in payment rates.
+                                                                                                                                        Per capita Original Medicare payment for
+Outpatient Dialysis Facility Per Capita Standardized                                                                                    Outpatient Dialysis Facility services, adjusted for
+Medicare Payment                                                                       OP_DLYS_MDCR_STDZD_PYMT_PC                       geographic differences in payment rates.
+                                                                                                                                        Per user Original Medicare payment for Outpatient
+Outpatient Dialysis Facility Per User Standardized                                                                                      Dialysis Facility services, adjusted for geographic
+Medicare Payment                                                                       OP_DLYS_MDCR_STDZD_PYMT_PER_USER                 differences in payment rates.
+                                                                                                                                        Number of Original Medicare beneficiaries using
+# Outpatient Dialysis Facility Users                                     BENES_OP_DLYS_CNT                                              Outpatient Dialysis Facility services.
+                                                                                                                                        Percentage of Original Medicare beneficiaries
+% of Beneficiaries Using Outpatient Dialysis Facility   BENES_OP_DLYS_PCT                                                               using Outpatient Dialysis Facility services.
+Outpatient Dialysis Facility Visits Per 1,000                                                                                           Number of Outpatient Dialysis Facility visits per
+Beneficiaries                                                                                OP_DLYS_VISITS_PER_1000_BENES              1,000 OM beneficiaries.
+                                                                                                                                        Actual Original Medicare payment for Federally
+                                                                                                                                        Qualified Health Center (FQHC) / Rural Health
+FQHC/RHC Actual Medicare Payment                              FQHC_RHC_MDCR_PYMT_AMT                                                    Center (RHC) services.
+                                                                                                                                        Actual Original Medicare payment for FQHC/RHC
+FQHC/RHC Actual Medicare Payment as % of Total                                                                                          services, as a percentage of total actual Medicare
+Actual Medicare Payment                                                        FQHC_RHC_MDCR_PYMT_PCT                                   payment.
+                                                                                                                                        Actual per capita Original Medicare payment for
+FQHC/RHC Per Capita Actual Medicare Payment       FQHC_RHC_MDCR_PYMT_PC                                                                 FQHC/RHC services.
+                                                                                                                                        Actual per user Original Medicare payment for
+FQHC/RHC Per User Actual Medicare Payment           FQHC_RHC_MDCR_PYMT_PER_USER                                                         FQHC/RHC services.
+                                                                                                                                        Original Medicare payment for FQHC/RHC
+                                                                                                                                        services, adjusted for geographic differences in
+FQHC/RHC Standardized Medicare Payment                FQHC_RHC_MDCR_STDZD_PYMT_AMT                                                      payment rates.
+                                                                                                                                        Original Medicare payment for FQHC/RHC
+                                                                                                                                        services as a percentage of total Original Medicare
+FQHC/RHC Standardized Medicare Payment as %                                                                                             payment, adjusted for geographic differences in
+of Total Standardized Medicare Payment                         FQHC_RHC_MDCR_STDZD_PYMT_PCT                                             payment rates.
+                                                                                                                                        Per capita Original Medicare payment for
+FQHC/RHC Per Capita Standardized Medicare                                                                                               FQHC/RHC services, adjusted for geographic
+Payment                                                                                         FQHC_RHC_MDCR_STDZD_PYMT_PC             differences in payment rates.
+                                                                                                                                        Per user Original Medicare payment for
+FQHC/RHC Per User Standardized Medicare                                                                                                 FQHC/RHC services, adjusted for geographic
+Payment                                                                                         FQHC_RHC_MDCR_STDZD_PYMT_PU             differences in payment rates.
+                                                                                                                                        Number of Original Medicare beneficiaries using
+# FQHC/RHC Users                                                                    BENES_FQHC_RHC_CNT                                  FQHC/RHC services.
+                                                                                                                                        Percentage of Original Medicare beneficiaries
+% of Beneficiaries Using FQHC/RHC                                  BENES_FQHC_RHC_PCT                                                   using FQHC/RHC services.
+                                                                                                                                        Number of FQHC/RHC visits per 1,000 OM
+FQHC/RHC Visits Per 1,000 Beneficiaries                       FQHC_RHC_VISITS_PER_1000_BENES                                            beneficiaries.
+                                                                                                                                        Actual Original Medicare payment for services in
+Ambulance Actual Medicare Payment                               AMBLNC_MDCR_PYMT_AMT                                                    the Ambulance category, as defined by RBCS.
+
+                                                                                                                                   Actual Original Medicare payment for services in
+                                                                                                                                   the Ambulance category as defined by RBCS, as a
+Ambulance Actual Medicare Payment as % of Total                                                                                    percentage of total actual Original Medicare
+Actual Medicare Payment                                                        AMBLNC_MDCR_PYMT_PCT                                payment.
+                                                                                                                                   Actual per capita Original Medicare payment for
+                                                                                                                                   services in the Ambulance category, as defined by
+Ambulance Per Capita Actual Medicare Payment        AMBLNC_MDCR_PYMT_PC                                                            RBCS.
+                                                                                                                                   Actual per user Original Medicare payment for
+                                                                                                                                   services in the Ambulance category, as defined by
+Ambulance Per User Actual Medicare Payment            AMBLNC_MDCR_PYMT_PER_USER                                                    RBCS.
+
+                                                                                                                                   Original Medicare payment for services in the
+                                                                                                                                   Ambulance category as defined by RBCS, adjusted
+Ambulance Standardized Medicare Payment                 AMBLNC_MDCR_STDZD_PYMT_AMT                                                 for geographic differences in payment rates.
+
+                                                                                                                                   Original Medicare payment for services in the
+                                                                                                                                   Ambulance category as defined by RBCS, as a
+                                                                                                                                   percentage of total Original Medicare payment
+Ambulance Standardized Medicare Payment as %                                                                                       adjusted for geographic differences in payment
+of Total Standardized Medicare Payment                         AMBLNC_MDCR_STDZD_PYMT_PCT                                          rates.
+                                                                                                                                   Per capita Original Medicare payment for services
+                                                                                                                                   in the Ambulance category as defined by RBCS,
+Ambulance Per Capita Standardized Medicare                                                                                         adjusted for geographic differences in payment
+Payment                                                                                           AMBLNC_MDCR_STDZD_PYMT_PC        rates.
+                                                                                                                                   Per user Original Medicare payment for services in
+                                                                                                                                   the Ambulance category as defined by RBCS,
+Ambulance Per User Standardized Medicare                                                                                           adjusted for geographic differences in payment
+Payment                                                                                           AMBLNC_MDCR_STDZD_PYMT_PER_USER  rates.
+                                                                                                                                   Number of Original Medicare beneficiaries using
+                                                                                                                                   services in the Ambulance category, as defined by
+# Ambulance Users                                                                     BENES_AMBLNC_CNT                             RBCS.
+                                                                                                                                   Percentage of Original Medicare beneficiaries
+                                                                                                                                   using services in the Ambulance category, as
+% of Beneficiaries Using Ambulance                                   BENES_AMBLNC_PCT                                              defined by RBCS.
+                                                                                                                                   Number of events in the Ambulance category as
+Ambulance Events Per 1,000 Beneficiaries                     AMBLNC_EVNTS_PER_1000_BENES                                           defined by RBCS, per 1,000 OM beneficiaries.
+                                                                                                                                   Actual Original Medicare payment for services in
+Treatments Actual Medicare Payment                               TRTMNTS_MDCR_PYMT_AMT                                             the Treatments category, as defined by RBCS.
+                                                                                                                                   Actual Original Medicare payment for services in
+                                                                                                                                   the Treatments category as defined by RBCS, as a
+Treatments Actual Medicare Payment as % of Total                                                                                   percentage of total actual Original Medicare
+Actual Medicare Payment                                                        TRTMNTS_MDCR_PYMT_PCT                               payment.
+                                                                                                                                   Actual per capita Original Medicare payment for
+                                                                                                                                   services in the Treatments category, as defined by
+Treatments Per Capita Actual Medicare Payment        TRTMNTS_MDCR_PYMT_PC                                                          RBCS.
+                                                                                                                                   Actual per user Original Medicare payment for
+                                                                                                                                   services in the Treatments category, as defined by
+Treatments Per User Actual Medicare Payment            TRTMNTS_MDCR_PYMT_PER_USER                                                  RBCS.
+
+                                                                                                                                   Original Medicare payment for services in the
+                                                                                                                                   Treatments category as defined by RBCS, adjusted
+Treatments Standardized Medicare Payment                 TRTMNTS_MDCR_STDZD_PYMT_AMT                                               for geographic differences in payment rates.
+
+                                                                                                                                   Original Medicare payment for services in the
+                                                                                                                                   Treatments category as defined by RBCS, as a
+                                                                                                                                   percentage of total Original Medicare payment
+Treatments Standardized Medicare Payment as %                                                                                      adjusted for geographic differences in payment
+of Total Standardized Medicare Payment                         TRTMNTS_MDCR_STDZD_PYMT_PCT                                         rates.
+                                                                                                                                   Per capita Original Medicare payment for services
+                                                                                                                                   in the Treatments category as defined by RBCS,
+Treatments Per Capita Standardized Medicare                                                                                        adjusted for geographic differences in payment
+Payment                                                                                         TRTMNTS_MDCR_STDZD_PYMT_PC         rates.
+
+                                                                                                                                         Per user Original Medicare payment for services in
+                                                                                                                                         the Treatments category as defined by RBCS,
+Treatments Per User Standardized Medicare                                                                                                adjusted for geographic differences in payment
+Payment                                                                                           TRTMNTS_MDCR_STDZD_PYMT_PER_USER       rates.
+                                                                                                                                         Number of Original Medicare beneficiaries using
+                                                                                                                                         services in the Treatments category, as defined by
+# Treatments Users                                                                     BENES_TRTMNTS_CNT                                 RBCS.
+                                                                                                                                         Percentage of Original Medicare beneficiaries
+                                                                                                                                         using services in the Treatments category, as
+% of Beneficiaries Using Treatments                                  BENES_TRTMNTS_PCT                                                   defined by RBCS.
+                                                                                                                                         Number of events in the Treatments category as
+Treatments Events Per 1,000 Beneficiaries                     TRTMNTS_EVNTS_PER_1000_BENES                                               defined by RBCS, per 1,000 OM beneficiaries.
+                                                                                                                                         Actual Original Medicare payment for Other Part B
+Other Services Actual Medicare Payment                        PTB_OTHR_SRVCS_MDCR_PYMT_AMT                                               services.
+                                                                                                                                         Original Medicare payment for Other Part B
+                                                                                                                                         services, adjusted for geographic differences in
+Other Services Standardized Medicare Payment          PTB_OTHR_SRVCS_MDCR_STDZD_PYMT                                                     payment rates.
+
+Total Population Based Payment Reduction                                                                                                 Total Population-Based Payment (PBP) Reduction
+Medicare Payment***                                                                 TOT_PBPMT_RDCTN_AMT                                  payment for Original Medicare beneficiaries.
+
+                                                                                                                                         Per capita Population-Based Payment (PBP)
+Total Population Based Payment Reduction Per                                                                                             Reduction payment for Original Medicare
+Capita Medicare Payment***                                                  TOT_PBPMT_RDCTN_PCC                                          beneficiaries.
+
+                                                                                                                                         Prevention Quality Indicator (PQI) 3: Hospital
+                                                                                                                                         admissions for Diabetes Long-Term complications
+PQI03 Diabetes LT Complication Admission Rate                                                                                            for Original Medicare beneficiaries ages less than
+(age < 65)                                                                                         PQI03_DBTS_AGE_LT_65                  65 per 100,000 OM beneficiaries.
+
+                                                                                                                                         Prevention Quality Indicator (PQI) 3: Hospital
+                                                                                                                                         admissions for Diabetes Long-Term complications
+PQI03 Diabetes LT Complication Admission Rate                                                                                            for Original Medicare beneficiaries ages 65-74 per
+(age 65-74)                                                                                     PQI03_DBTS_AGE_65_74                     100,000 OM beneficiaries.
+
+                                                                                                                                         Prevention Quality Indicator (PQI) 3: Hospital
+                                                                                                                                         admissions for Diabetes Long-Term complications
+PQI03 Diabetes LT Complication Admission Rate                                                                                            for Original Medicare beneficiaries ages 75 and
+(age 75+)                                                                                          PQI03_DBTS_AGE_GE_75                  older per 100,000 OM beneficiaries.
+
+                                                                                                                                         Prevention Quality Indicator (PQI) 5: Hospital
+                                                                                                                                         admissions for Chronic Obstructive Pulmonary
+                                                                                                                                         Disease (COPD) or Asthma for Original Medicare
+PQI05 COPD or Asthma in Older Adults Admission                                                                                           beneficiaries ages 40-64 per 100,000 OM
+Rate (age 40-64)                                                                           PQI05_COPD_ASTHMA_AGE_40_64                   beneficiaries.
+                                                                                                                                         Prevention Quality Indicator (PQI) 5: Hospital
+                                                                                                                                         admissions for Chronic Obstructive Pulmonary
+                                                                                                                                         Disease (COPD) or Asthma for Original Medicare
+PQI05 COPD or Asthma in Older Adults Admission                                                                                           beneficiaries ages 65-74 per 100,000 OM
+Rate (age 65-74)                                                                           PQI05_COPD_ASTHMA_AGE_65_74                   beneficiaries.
+                                                                                                                                         Prevention Quality Indicator (PQI) 5: Hospital
+                                                                                                                                         admissions for Chronic Obstructive Pulmonary
+                                                                                                                                         Disease (COPD) or Asthma for Original Medicare
+PQI05 COPD or Asthma in Older Adults Admission                                                                                           beneficiaries ages 75 and older per 100,000 OM
+Rate (age 75+)                                                                               PQI05_COPD_ASTHMA_AGE_GE_75                 beneficiaries.
+                                                                                                                                         Prevention Quality Indicator (PQI) 7: Hospital
+                                                                                                                                         admissions for Hypertension for Original Medicare
+                                                                                                                                         beneficiaries ages less than 65 per 100,000 OM
+PQI07 Hypertension Admission Rate (age < 65)            PQI07_HYPRTNSN_AGE_LT_65                                                         beneficiaries.
+
+                                                                                                                                        Prevention Quality Indicator (PQI) 7: Hospital
+                                                                                                                                        admissions for Hypertension for Original Medicare
+                                                                                                                                        beneficiaries ages 65-74 per 100,000 OM
+PQI07 Hypertension Admission Rate (age 65-74)         PQI07_HYPRTNSN_AGE_65_74                                                          beneficiaries.
+                                                                                                                                        Prevention Quality Indicator (PQI) 7: Hospital
+                                                                                                                                        admissions for Hypertension for Original Medicare
+                                                                                                                                        beneficiaries ages 75 and older per 100,000 OM
+PQI07 Hypertension Admission Rate (age 75+)             PQI07_HYPRTNSN_AGE_GE_75                                                        beneficiaries.
+                                                                                                                                        Prevention Quality Indicator (PQI) 8: Hospital
+                                                                                                                                        admissions for Congestive Heart Failure (CHF) in
+                                                                                                                                        Original Medicare beneficiaries ages less than 65
+PQI08 CHF Admission Rate (age < 65)                               PQI08_CHF_AGE_LT_65                                                   per 100,000 OM beneficiaries.
+                                                                                                                                        Prevention Quality Indicator (PQI) 8: Hospital
+                                                                                                                                        admissions for Congestive Heart Failure (CHF) in
+                                                                                                                                        Original Medicare beneficiaries ages 65-74 per
+PQI08 CHF Admission Rate (age 65-74)                           PQI08_CHF_AGE_65_74                                                      100,000 OM beneficiaries.
+                                                                                                                                        Prevention Quality Indicator (PQI) 8: Hospital
+                                                                                                                                        admissions for Congestive Heart Failure (CHF) in
+                                                                                                                                        Original Medicare beneficiaries ages 75 and older
+PQI08 CHF Admission Rate (age 75+)                                PQI08_CHF_AGE_GE_75                                                   per 100,000 OM beneficiaries.
+                                                                                                                                        Prevention Quality Indicator (PQI) 11: Hospital
+                                                                                                                                        admissions for Bacterial Pneumonia for Original
+PQI11 Bacterial Pneumonia Admission Rate (age <                                                                                         Medicare beneficiaries ages less than 65 per
+65)                                                                                                    PQI11_BCTRL_PNA_AGE_LT_65        100,000 OM beneficiaries.
+                                                                                                                                        Prevention Quality Indicator (PQI) 11: Hospital
+                                                                                                                                        admissions for Bacterial Pneumonia for Original
+PQI11 Bacterial Pneumonia Admission Rate (age 65-                                                                                       Medicare beneficiaries ages 65-74 per 100,000
+74)                                                                  PQI11_BCTRL_PNA_AGE_65_74                                          OM beneficiaries.
+                                                                                                                                        Prevention Quality Indicator (PQI) 11: Hospital
+                                                                                                                                        admissions for Bacterial Pneumonia for Original
+PQI11 Bacterial Pneumonia Admission Rate (age                                                                                           Medicare beneficiaries ages 75 and older per
+75+)                                                                                                 PQI11_BCTRL_PNA_AGE_GE_75          100,000 OM beneficiaries.
+                                                                                                                                        Prevention Quality Indicator (PQI) 12: Hospital
+                                                                                                                                        admissions for Urinary Tract Infections (UTI) for
+                                                                                                                                        Original Medicare beneficiaries ages less than 65
+PQI12 UTI Admission Rate (age < 65)                                 PQI12_UTI_AGE_LT_65                                                 per 100,000 OM beneficiaries.
+                                                                                                                                        Prevention Quality Indicator (PQI) 12: Hospital
+                                                                                                                                        admissions for Urinary Tract Infections (UTI) for
+                                                                                                                                        Original Medicare beneficiaries ages 65-74 per
+PQI12 UTI Admission Rate (age 65-74)                              PQI12_UTI_AGE_65_74                                                   100,000 OM beneficiaries.
+                                                                                                                                        Prevention Quality Indicator (PQI) 12: Hospital
+                                                                                                                                        admissions for Urinary Tract Infections (UTI) for
+                                                                                                                                        Original Medicare beneficiaries ages 75 and older
+PQI12 UTI Admission Rate (age 75+)                                  PQI12_UTI_AGE_GE_75                                                 per 100,000 OM beneficiaries.
+                                                                                                                                        Prevention Quality Indicator (PQI) 15: Hospital
+                                                                                                                                        admissions for Asthma for Original Medicare
+PQI15 Asthma in Younger Adults Admission Rate                                                                                           beneficiaries ages less than 40 per 100,000 OM
+(age < 40)                                                                                         PQI15_ASTHMA_AGE_LT_40               beneficiaries.
+                                                                                                                                        Prevention Quality Indicator (PQI) 16:  Hospital
+                                                                                                                                        admissions for Lower Extremity Amputation of
+PQI16 Lower Extremity Amputation Admission Rate                                                                                         Original Medicare beneficiaries ages less than 65
+(age < 65)                                                                                         PQI16_LWRXTRMTY_AMPUTN_AGE_LT_65     per 100,000 OM beneficiaries.
+                                                                                                                                        Prevention Quality Indicator (PQI) 16:   Hospital
+                                                                                                                                        admissions for Lower Extremity Amputation of
+PQI16 Lower Extremity Amputation Admission Rate                                                                                         Original Medicare beneficiaries ages 65-74 per
+(age 65-74)                                                                                   PQI16_LWRXTRMTY_AMPUTN_AGE_65_74          100,000 OM beneficiaries.
+                                                                                                                                        Prevention Quality Indicator (PQI) 16: Hospital
+                                                                                                                                        admissions for Lower Extremity Amputation for
+PQI16 Lower Extremity Amputation Admission Rate                                                                                         Original Medicare beneficiaries ages 75 and older
+(age 75+)                                                                                         PQI16_LWRXTRMTY_AMPUTN_AGE_GE_75      per 100,000 OM beneficiaries.
+
+Notes:
+All variables are suppressed where the count of beneficiaries or count of users is less than 11. Suppressed variables are marked with "*".
+*Original Medicare (OM) refers to the traditional Medicare Fee-for-Service (FFS) program covering Part A and Part B.
+**Data is suppressed for Puerto Rico, the Virgin Islands, and all other U.S. territories.
+***Data is only available for 2017-2024.
+
+List of Acronyms:
+ASC - Ambulatory Surgery Center
+CHF - Congestive Heart Failure
+COPD - Chronic Obstructive Pulmonary Disease
+DME - Durable Medical Equipment
+E&M - Evaluation and Management
+ED - Emergency Department
+FFS - Fee-for-Service
+FQHC - Federally Qualified Health Center
+HH - Home Health
+IP - Inpatient
+IRF - Inpatient Rehabilitation Facility
+LTCH - Long-Term Care Hospital
+MA - Medicare Advantage
+OM - Original Medicare
+OP - Outpatient
+PAC - Post-Acute Care
+PQI - Prevention Quality Indicator
+RHC - Rural Health Center
+SNF - Skilled Nursing Facility
+UTI - Urinary Tract Infection
+
