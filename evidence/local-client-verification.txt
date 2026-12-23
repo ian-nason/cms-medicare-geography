@@ -1,0 +1,19 @@
+== python duckdb 1.5.5 local read-only ==
+python duckdb 1.5.5
+tables: [('codebook', 246), ('geo_variation', 36994), ('marker_cells', 1493791), ('sources', 8)]
+national 2024: (71035683, Decimal('0.5484'))
+marker census: [('*', 686853), ('NA', 806938)]
+== R duckdb 1.5.5 local ==
+Loading required package: DBI
+R duckdb 1.5.5 
+duckdb is storing downloaded extensions and secrets under ~/.duckdb:
+i /home/inason/.duckdb
+This persists across sessions and is shared with the DuckDB CLI and other clients.
+i Run duckdb(shared_home = FALSE) to use a temporary directory instead.
+i See ?duckdb_storage for details and alternatives.
+      n
+1 36994
+  BENES_TOTAL_CNT MA_PRTCPTN_RATE
+1        71035683          0.5484
+  markers
+1 1493791

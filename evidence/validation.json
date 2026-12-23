@@ -1,0 +1,338 @@
+{
+  "dataset": "cms-medicare-geography",
+  "source": {
+    "component": "geo_variation_puf",
+    "url": "https://data.cms.gov/sites/default/files/2026-04/cc600d1e-d475-4b0e-80dc-1f64c01ca68c/2014-2024%20Original%20Medicare%20Geographic%20Variation%20Public%20Use%20File.csv",
+    "sha256": "10c8304012da34da3ecfe4caf4548927095f693383814d0e79ce6711b6806fad",
+    "bytes": 57865948,
+    "http_last_modified": "Wed, 29 Apr 2026 14:14:34 GMT",
+    "retrieved_utc": "2026-12-22T18:30:04Z"
+  },
+  "quality_results": {
+    "F_cells": {
+      "star": 686853,
+      "na": 806938,
+      "max_int_digits": 12,
+      "max_frac_digits": 4
+    },
+    "C_rows": {
+      "rows": 36994,
+      "years": {
+        "2015": 3363,
+        "2016": 3362,
+        "2018": 3362,
+        "2019": 3362,
+        "2021": 3364,
+        "2023": 3365,
+        "2024": 3365,
+        "2014": 3362,
+        "2017": 3362,
+        "2020": 3362,
+        "2022": 3365
+      },
+      "levels": {
+        "State": 1815,
+        "County": 35146,
+        "National": 33
+      },
+      "ages": {
+        "<65": 616,
+        "All": 35762,
+        ">=65": 616
+      }
+    },
+    "D_key": {
+      "five_part_dup_groups": 0,
+      "four_part_dup_groups": 33,
+      "null_code_rows": [
+        [
+          "National",
+          "National",
+          33
+        ],
+        [
+          "State",
+          "Territory",
+          33
+        ],
+        [
+          "State",
+          "ZZ",
+          33
+        ]
+      ]
+    },
+    "E_bijection": {
+      "typed_nulls": 1493791,
+      "marker_rows": 1493791
+    },
+    "G_ratios": [
+      {
+        "check": "MA_PRTCPTN_RATE = BENES_MA_CNT / BENES_WTH_PTAPTB_CNT",
+        "max_abs_err_or_min": 5.0000000000050004e-05,
+        "n_or_max": 35754
+      },
+      {
+        "check": "IP_MDCR_PYMT_PCT = IP_MDCR_PYMT_AMT / TOT_MDCR_PYMT_AMT",
+        "max_abs_err_or_min": 5.004633525901303e-05,
+        "n_or_max": 36290
+      },
+      {
+        "check": "IP_MDCR_STDZD_PYMT_PCT = IP_MDCR_STDZD_PYMT_AMT / TOT_MDCR_STDZD_PYMT_AMT",
+        "max_abs_err_or_min": 5.0400538611328205e-05,
+        "n_or_max": 36290
+      },
+      {
+        "check": "OP_MDCR_PYMT_PCT = OP_MDCR_PYMT_AMT / TOT_MDCR_PYMT_AMT",
+        "max_abs_err_or_min": 5.0055301227314164e-05,
+        "n_or_max": 36346
+      },
+      {
+        "check": "OP_MDCR_STDZD_PYMT_PCT = OP_MDCR_STDZD_PYMT_AMT / TOT_MDCR_STDZD_PYMT_AMT",
+        "max_abs_err_or_min": 5.04431478723158e-05,
+        "n_or_max": 36346
+      },
+      {
+        "check": "ASC_MDCR_PYMT_PCT = ASC_MDCR_PYMT_AMT / TOT_MDCR_PYMT_AMT",
+        "max_abs_err_or_min": 5.004764053959283e-05,
+        "n_or_max": 35875
+      },
+      {
+        "check": "ASC_MDCR_STDZD_PYMT_PCT = ASC_MDCR_STDZD_PYMT_AMT / TOT_MDCR_STDZD_PYMT_AMT",
+        "max_abs_err_or_min": 5.000083019155669e-05,
+        "n_or_max": 35875
+      },
+      {
+        "check": "SNF_MDCR_PYMT_PCT = SNF_MDCR_PYMT_AMT / TOT_MDCR_PYMT_AMT",
+        "max_abs_err_or_min": 5.010790127485398e-05,
+        "n_or_max": 35515
+      },
+      {
+        "check": "SNF_MDCR_STDZD_PYMT_PCT = SNF_MDCR_STDZD_PYMT_AMT / TOT_MDCR_STDZD_PYMT_AMT",
+        "max_abs_err_or_min": 5.00079159967276e-05,
+        "n_or_max": 35515
+      },
+      {
+        "check": "IRF_MDCR_PYMT_PCT = IRF_MDCR_PYMT_AMT / TOT_MDCR_PYMT_AMT",
+        "max_abs_err_or_min": 5.002603835960878e-05,
+        "n_or_max": 27481
+      },
+      {
+        "check": "IRF_MDCR_STDZD_PYMT_PCT = IRF_MDCR_STDZD_PYMT_AMT / TOT_MDCR_STDZD_PYMT_AMT",
+        "max_abs_err_or_min": 5.00035823175482e-05,
+        "n_or_max": 27481
+      },
+      {
+        "check": "LTCH_MDCR_PYMT_PCT = LTCH_MDCR_PYMT_AMT / TOT_MDCR_PYMT_AMT",
+        "max_abs_err_or_min": 4.9999258949116714e-05,
+        "n_or_max": 17599
+      },
+      {
+        "check": "LTCH_MDCR_STDZD_PYMT_PCT = LTCH_MDCR_STDZD_PYMT_AMT / TOT_MDCR_STDZD_PYMT_AMT",
+        "max_abs_err_or_min": 4.999740890913266e-05,
+        "n_or_max": 17599
+      },
+      {
+        "check": "HH_MDCR_PYMT_PCT = HH_MDCR_PYMT_AMT / TOT_MDCR_PYMT_AMT",
+        "max_abs_err_or_min": 5.009774962824731e-05,
+        "n_or_max": 34952
+      },
+      {
+        "check": "HH_MDCR_STDZD_PYMT_PCT = HH_MDCR_STDZD_PYMT_AMT / TOT_MDCR_STDZD_PYMT_AMT",
+        "max_abs_err_or_min": 5.001621962778119e-05,
+        "n_or_max": 34952
+      },
+      {
+        "check": "HOSPC_MDCR_PYMT_PCT = HOSPC_MDCR_PYMT_AMT / TOT_MDCR_PYMT_AMT",
+        "max_abs_err_or_min": 5.0064847549435854e-05,
+        "n_or_max": 34122
+      },
+      {
+        "check": "HOSPC_MDCR_STDZD_PYMT_PCT = HOSPC_MDCR_STDZD_PYMT_AMT / TOT_MDCR_STDZD_PYMT_AMT",
+        "max_abs_err_or_min": 5.0031833111021e-05,
+        "n_or_max": 34122
+      },
+      {
+        "check": "EM_MDCR_PYMT_PCT = EM_MDCR_PYMT_AMT / TOT_MDCR_PYMT_AMT",
+        "max_abs_err_or_min": 5.023570760046003e-05,
+        "n_or_max": 36347
+      },
+      {
+        "check": "EM_MDCR_STDZD_PYMT_PCT = EM_MDCR_STDZD_PYMT_AMT / TOT_MDCR_STDZD_PYMT_AMT",
+        "max_abs_err_or_min": 5.0259608548722245e-05,
+        "n_or_max": 36347
+      },
+      {
+        "check": "PRCDRS_MDCR_PYMT_PCT = PRCDRS_MDCR_PYMT_AMT / TOT_MDCR_PYMT_AMT",
+        "max_abs_err_or_min": 5.0316490919924406e-05,
+        "n_or_max": 36336
+      },
+      {
+        "check": "PRCDRS_MDCR_STDZD_PYMT_PCT = PRCDRS_MDCR_STDZD_PYMT_AMT / TOT_MDCR_STDZD_PYMT_AMT",
+        "max_abs_err_or_min": 5.0937920610998055e-05,
+        "n_or_max": 36336
+      },
+      {
+        "check": "TESTS_MDCR_PYMT_PCT = TESTS_MDCR_PYMT_AMT / TOT_MDCR_PYMT_AMT",
+        "max_abs_err_or_min": 5.025597880567098e-05,
+        "n_or_max": 36341
+      },
+      {
+        "check": "TESTS_MDCR_STDZD_PYMT_PCT = TESTS_MDCR_STDZD_PYMT_AMT / TOT_MDCR_STDZD_PYMT_AMT",
+        "max_abs_err_or_min": 5.0471860151844565e-05,
+        "n_or_max": 36341
+      },
+      {
+        "check": "IMGNG_MDCR_PYMT_PCT = IMGNG_MDCR_PYMT_AMT / TOT_MDCR_PYMT_AMT",
+        "max_abs_err_or_min": 5.01113001191017e-05,
+        "n_or_max": 36345
+      },
+      {
+        "check": "IMGNG_MDCR_STDZD_PYMT_PCT = IMGNG_MDCR_STDZD_PYMT_AMT / TOT_MDCR_STDZD_PYMT_AMT",
+        "max_abs_err_or_min": 5.0068875677733785e-05,
+        "n_or_max": 36345
+      },
+      {
+        "check": "DME_MDCR_PYMT_PCT = DME_MDCR_PYMT_AMT / TOT_MDCR_PYMT_AMT",
+        "max_abs_err_or_min": 5.0190429743905696e-05,
+        "n_or_max": 36330
+      },
+      {
+        "check": "DME_MDCR_STDZD_PYMT_PCT = DME_MDCR_STDZD_PYMT_AMT / TOT_MDCR_STDZD_PYMT_AMT",
+        "max_abs_err_or_min": 5.000108416453389e-05,
+        "n_or_max": 36330
+      },
+      {
+        "check": "OP_DLYS_MDCR_PYMT_PCT = OP_DLYS_MDCR_PYMT_AMT / TOT_MDCR_PYMT_AMT",
+        "max_abs_err_or_min": 4.99995317168201e-05,
+        "n_or_max": 28427
+      },
+      {
+        "check": "OP_DLYS_MDCR_STDZD_PYMT_PCT = OP_DLYS_MDCR_STDZD_PYMT_AMT / TOT_MDCR_STDZD_PYMT_AMT",
+        "max_abs_err_or_min": 5.0028603935686755e-05,
+        "n_or_max": 28427
+      },
+      {
+        "check": "FQHC_RHC_MDCR_PYMT_PCT = FQHC_RHC_MDCR_PYMT_AMT / TOT_MDCR_PYMT_AMT",
+        "max_abs_err_or_min": 5.003738620242351e-05,
+        "n_or_max": 36052
+      },
+      {
+        "check": "FQHC_RHC_MDCR_STDZD_PYMT_PCT = FQHC_RHC_MDCR_STDZD_PYMT_AMT / TOT_MDCR_STDZD_PYMT_AMT",
+        "max_abs_err_or_min": 5.018657941714688e-05,
+        "n_or_max": 36052
+      },
+      {
+        "check": "AMBLNC_MDCR_PYMT_PCT = AMBLNC_MDCR_PYMT_AMT / TOT_MDCR_PYMT_AMT",
+        "max_abs_err_or_min": 5.0100569272053946e-05,
+        "n_or_max": 36147
+      },
+      {
+        "check": "AMBLNC_MDCR_STDZD_PYMT_PCT = AMBLNC_MDCR_STDZD_PYMT_AMT / TOT_MDCR_STDZD_PYMT_AMT",
+        "max_abs_err_or_min": 5.0645581525262176e-05,
+        "n_or_max": 36147
+      },
+      {
+        "check": "TRTMNTS_MDCR_PYMT_PCT = TRTMNTS_MDCR_PYMT_AMT / TOT_MDCR_PYMT_AMT",
+        "max_abs_err_or_min": 5.004640757817064e-05,
+        "n_or_max": 36335
+      },
+      {
+        "check": "TRTMNTS_MDCR_STDZD_PYMT_PCT = TRTMNTS_MDCR_STDZD_PYMT_AMT / TOT_MDCR_STDZD_PYMT_AMT",
+        "max_abs_err_or_min": 5.0673435871118055e-05,
+        "n_or_max": 36335
+      },
+      {
+        "check": "BENES_IP_PCT = BENES_IP_CVRD_STAY_CNT / BENES_OM_CNT",
+        "max_abs_err_or_min": 5.000000000002225e-05,
+        "n_or_max": 36290
+      },
+      {
+        "check": "BENE_FEML_PCT + BENE_MALE_PCT in [0.9990, 1.0010]",
+        "max_abs_err_or_min": 0.9991,
+        "n_or_max": 1.0001
+      }
+    ],
+    "H_portal_controls": {
+      "rows_compared": 7,
+      "fields_per_row": 246
+    },
+    "I_traps": {
+      "national_2024_benes_total": 71035683,
+      "national_2024_ma_share": 0.5484,
+      "national_2024_stdzd_pymt_pc": 12553.26,
+      "autauga_al_2024_benes_total": 12573,
+      "autauga_al_2024_ma_share": 0.6381
+    },
+    "J_structure": {
+      "county_age_levels": [
+        "All"
+      ],
+      "county_leading_zero_rows": 3558,
+      "ct_codes_by_year": [
+        [
+          2014,
+          "09001",
+          "09015"
+        ],
+        [
+          2015,
+          "09001",
+          "09015"
+        ],
+        [
+          2016,
+          "09001",
+          "09015"
+        ],
+        [
+          2017,
+          "09001",
+          "09015"
+        ],
+        [
+          2018,
+          "09001",
+          "09015"
+        ],
+        [
+          2019,
+          "09001",
+          "09015"
+        ],
+        [
+          2020,
+          "09001",
+          "09015"
+        ],
+        [
+          2021,
+          "09001",
+          "09015"
+        ],
+        [
+          2022,
+          "09110",
+          "09190"
+        ],
+        [
+          2023,
+          "09110",
+          "09190"
+        ],
+        [
+          2024,
+          "09110",
+          "09190"
+        ]
+      ]
+    },
+    "table_rows": {
+      "geo_variation": 36994,
+      "marker_cells": 1493791,
+      "codebook": 246,
+      "sources": 8
+    }
+  },
+  "quality_failures": []
+}

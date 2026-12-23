@@ -1,0 +1,60 @@
+{
+  "dataset": "cms-medicare-geography",
+  "edition": "2014-2024 PUF (published 2026-04, catalog modified 2026-05-15)",
+  "landing_page": "https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-geographic-comparisons/medicare-geographic-variation-by-national-state-county",
+  "dataset_uuid": "6219697b-8f6c-4164-bed4-cd9317c58ebc",
+  "files": [
+    {
+      "component": "geo_variation_puf",
+      "url": "https://data.cms.gov/sites/default/files/2026-04/cc600d1e-d475-4b0e-80dc-1f64c01ca68c/2014-2024%20Original%20Medicare%20Geographic%20Variation%20Public%20Use%20File.csv",
+      "sha256": "10c8304012da34da3ecfe4caf4548927095f693383814d0e79ce6711b6806fad",
+      "bytes": 57865948,
+      "http_last_modified": "Wed, 29 Apr 2026 14:14:34 GMT",
+      "retrieved_utc": "2026-12-22T18:30:04Z"
+    }
+  ],
+  "documentation": [
+    {
+      "component": "data_dictionary_pdf",
+      "url": "https://data.cms.gov/sites/default/files/2026-05/267755af-8e26-4bcd-a3ea-fef41c96b7fc/2014-2024%20Original%20Medicare%20Geographic%20Variation%20Data%20Dictionary.pdf",
+      "sha256": "75a8d4bef07d1900a50732c78a2aec688ba3ca132dad1dc6cab1a9243d55109f",
+      "note": "official data dictionary for the 2014-2024 edition (parsed into the codebook table)"
+    },
+    {
+      "component": "methods_paper_pdf",
+      "url": "https://data.cms.gov/sites/default/files/2026-05/Original%20Medicare%20Geographic%20Variation%20Public%20Use%20File%20Methods%20Paper.pdf",
+      "sha256": "e7c6ca8a3cb4cd761f44ee5d5e4ee78a379479a73cd93f69fb116c860a9944ca",
+      "note": "official methods paper (payment standardization, denominators)"
+    },
+    {
+      "component": "catalog_entry",
+      "url": "https://data.cms.gov/data.json",
+      "sha256": "5ad87b2c4730cfe30da0beb5510f0d2cb1562419316a1cc79479c1c6f23e1ad3",
+      "note": "data.cms.gov catalog entry for dataset 6219697b-8f6c-4164-bed4-cd9317c58ebc"
+    },
+    {
+      "component": "portal_row_stats",
+      "url": "https://data.cms.gov/data-api/v1/dataset/6219697b-8f6c-4164-bed4-cd9317c58ebc/data/stats",
+      "sha256": "947a22533e9b46a893694eedbd4f64c745853ef009d11f9be565f085f278df39",
+      "note": "portal row count at retrieval: total_rows 36994"
+    },
+    {
+      "component": "api_control_national_2024",
+      "url": "https://data.cms.gov/data-api/v1/dataset/6219697b-8f6c-4164-bed4-cd9317c58ebc/data?filter[YEAR]=2024&filter[BENE_GEO_LVL]=National",
+      "sha256": "d233fd6d0385dad5c78a4745609e413cec66235aef0faa9cb6189f8d89f7c403",
+      "note": "portal API control rows (compared field-by-field in GATE H)"
+    },
+    {
+      "component": "api_control_autauga_2024",
+      "url": "https://data.cms.gov/data-api/v1/dataset/6219697b-8f6c-4164-bed4-cd9317c58ebc/data?filter[YEAR]=2024&filter[BENE_GEO_CD]=01001",
+      "sha256": "870d4e974cb4417cb0b75f42b0062aff61ceac9ccad76375af7e6e68ae254cc7",
+      "note": "portal API control row, Autauga County AL (compared field-by-field in GATE H)"
+    },
+    {
+      "component": "api_control_ct_2024",
+      "url": "https://data.cms.gov/data-api/v1/dataset/6219697b-8f6c-4164-bed4-cd9317c58ebc/data?filter[YEAR]=2024&filter[BENE_GEO_LVL]=State&filter[BENE_GEO_DESC]=CT",
+      "sha256": "837111bcb0ff73bcd4f1488b27d217243b081688c4177502aedcd701ebed72b4",
+      "note": "portal API control rows, Connecticut 2024 (compared field-by-field in GATE H)"
+    }
+  ]
+}

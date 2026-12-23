@@ -30,8 +30,8 @@ State-level units include DC, PR, VI, an aggregate `Territory` row and `ZZ`
 Rates and percentages are **fractions of 1** (2024 national MA participation
 is `0.5484`). FIPS codes are TEXT with leading zeros and are
 **vintage-specific**: Connecticut switches from counties (09001-09015) to
-planning regions (09110-09190) within the panel, and every state has an
-`XX-UNKNOWN` county row. A NULL measure means the published cell was a marker,
+planning regions (09110-09190) within the panel, and states also carry an
+`XX-UNKNOWN` county row (code XX000). A NULL measure means the published cell was a marker,
 preserved verbatim in `marker_cells`.
 
 Observed (actual) and standardized payments are different measures:
