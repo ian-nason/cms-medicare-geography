@@ -1,0 +1,39 @@
+== anonymous range request ==
+HTTP/2 302 
+access-control-expose-headers: X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy
+x-repo-commit: b77ca87527c1edda271c05c62f24f555c05eb1f1
+HTTP/2 206 
+access-control-allow-headers: Content-Range, Content-Type, Content-Disposition, ETag
+content-range: bytes 0-99/39858176
+== signed-out python (datapond 0.1.8, duckdb<2.1) remote ATTACH ==
+Using CPython 3.12.3 interpreter at: /usr/bin/python3
+Creating virtual environment at: .venv
+   Updating https://github.com/datapond-db/datapond-build (v0.1.6)
+Downloading hf-xet (4.2MiB)
+Downloading pygments (1.2MiB)
+Downloading duckdb (20.5MiB)
+    Updated https://github.com/datapond-db/datapond-build (4d4972aaf901970ad2714e665b3064aa8d729a2f)
+   Building datapond-build @ git+https://github.com/datapond-db/datapond-build@4d4972aaf901970ad2714e665b3064aa8d729a2f
+      Built datapond-build @ git+https://github.com/datapond-db/datapond-build@4d4972aaf901970ad2714e665b3064aa8d729a2f
+100% ▕██████████████████████████████████████▏ (00:00:03.55 elapsed)     
+datapond 0.1.8 | duckdb 1.5.5
+rows: (36994,)
+national 2024: (71035683, Decimal('0.5484'))
+autauga: (12573,)
+markers: (1493791,)
+== signed-out R (duckdb 1.5.5) remote ATTACH ==
+Loading required package: DBI
+R duckdb 1.5.5 
+duckdb is storing downloaded extensions and secrets under ~/.duckdb:
+i /home/inason/.duckdb
+This persists across sessions and is shared with the DuckDB CLI and other clients.
+i Run duckdb(shared_home = FALSE) to use a temporary directory instead.
+i See ?duckdb_storage for details and alternatives.
+[1] 0
+[1] 0
+      n
+1 36994
+  BENES_TOTAL_CNT MA_PRTCPTN_RATE
+1        71035683          0.5484
+  markers
+1 1493791
